@@ -1,0 +1,9 @@
+{
+  "active_vehicles": {
+    "ABC-123": {
+      "entry_time": "2026-12-29T08:00:00",
+      "vehicle_type": "car"
+    }
+  },
+  "history": []
+}
